@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+
+}
+.box{
+    color: white;
+    background: url(zen-stones-bamboo-and-water-084730856_prevstill.webp);
+    backdrop-filter: blur(40px);
+    width: 600px;
+    padding: 30px;
+    margin: 50px;
+    border: 1px solid;
+    box-shadow: greenyellow 5px 5px 20px;
+}
